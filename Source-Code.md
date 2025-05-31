@@ -1,4 +1,4 @@
-Welcome to the catinvaders wiki!
+
 ``controller.A.onEvent(ControllerButtonEvent.Pressed, function () {
     chocolate = sprites.createProjectileFromSprite(img`
         . . . . . . . . . . . . . . . . 
